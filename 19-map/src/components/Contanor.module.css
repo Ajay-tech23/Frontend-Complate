@@ -1,0 +1,8 @@
+.contatnor{
+ border: 2px solid black;
+ border-radius: 5px;
+ margin: 15px;
+ width: 50%;
+ min-width: 300px;
+ padding: 15px;
+}
